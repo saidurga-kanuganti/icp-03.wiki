@@ -106,3 +106,6 @@ D)SCREENSHOTS:
 
 F)VIDEO LINK
 
+![](https://github.com/saidurga-kanuganti/icp-03/blob/main/Mon%20Sep%2013%202021%2021_46_41.webm)
+
+G) I have learned that how to manipulate data from the given data set
